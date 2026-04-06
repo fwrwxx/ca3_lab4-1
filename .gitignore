@@ -1,0 +1,25 @@
+# Build outputs
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.su
+
+# IDE files
+.cproject
+.project
+.metadata/
+.settings/
+*.launch
+
+# CubeMX backup
+*.bak
+*.ioc.bak
+
+# OS junk
+.DS_Store
+Thumbs.db
